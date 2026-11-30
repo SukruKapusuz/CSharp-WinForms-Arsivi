@@ -1,0 +1,10 @@
+E:\c#\29.11.2026\Alarm\bin\Debug\Alarm.exe.config
+E:\c#\29.11.2026\Alarm\bin\Debug\Alarm.exe
+E:\c#\29.11.2026\Alarm\bin\Debug\Alarm.pdb
+E:\c#\29.11.2026\Alarm\obj\Debug\Alarm.csproj.AssemblyReference.cache
+E:\c#\29.11.2026\Alarm\obj\Debug\Alarm.Form1.resources
+E:\c#\29.11.2026\Alarm\obj\Debug\Alarm.Properties.Resources.resources
+E:\c#\29.11.2026\Alarm\obj\Debug\Alarm.csproj.GenerateResource.cache
+E:\c#\29.11.2026\Alarm\obj\Debug\Alarm.csproj.CoreCompileInputs.cache
+E:\c#\29.11.2026\Alarm\obj\Debug\Alarm.exe
+E:\c#\29.11.2026\Alarm\obj\Debug\Alarm.pdb

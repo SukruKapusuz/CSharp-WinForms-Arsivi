@@ -28,50 +28,60 @@
         /// </summary>
         private void InitializeComponent()
         {
-            txtUzun = new TextBox();
-            txtKisa = new TextBox();
-            btnHesap = new Button();
+            label2 = new Label();
             label1 = new Label();
+            btnHesap = new Button();
+            txtKisa = new TextBox();
+            txtUzun = new TextBox();
             SuspendLayout();
             // 
-            // txtUzun
+            // label2
             // 
-            txtUzun.Location = new Point(115, 60);
-            txtUzun.Name = "txtUzun";
-            txtUzun.Size = new Size(100, 23);
-            txtUzun.TabIndex = 0;
-            // 
-            // txtKisa
-            // 
-            txtKisa.Location = new Point(115, 119);
-            txtKisa.Name = "txtKisa";
-            txtKisa.Size = new Size(100, 23);
-            txtKisa.TabIndex = 0;
-            // 
-            // btnHesap
-            // 
-            btnHesap.Location = new Point(148, 179);
-            btnHesap.Name = "btnHesap";
-            btnHesap.Size = new Size(75, 23);
-            btnHesap.TabIndex = 1;
-            btnHesap.Text = "Hesapla";
-            btnHesap.UseVisualStyleBackColor = true;
-            btnHesap.Click += btnHesap_Click;
+            label2.AutoSize = true;
+            label2.Location = new Point(198, 131);
+            label2.Name = "label2";
+            label2.Size = new Size(64, 15);
+            label2.TabIndex = 6;
+            label2.Text = "Kısa Kenar:";
             // 
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(115, 27);
+            label1.Location = new Point(198, 94);
             label1.Name = "label1";
-            label1.Size = new Size(38, 15);
-            label1.TabIndex = 2;
-            label1.Text = "label1";
+            label1.Size = new Size(70, 15);
+            label1.TabIndex = 7;
+            label1.Text = "Uzun Kenar:";
+            // 
+            // btnHesap
+            // 
+            btnHesap.Location = new Point(285, 193);
+            btnHesap.Name = "btnHesap";
+            btnHesap.Size = new Size(75, 23);
+            btnHesap.TabIndex = 5;
+            btnHesap.Text = "Hesapla";
+            btnHesap.UseVisualStyleBackColor = true;
+            // 
+            // txtKisa
+            // 
+            txtKisa.Location = new Point(348, 131);
+            txtKisa.Name = "txtKisa";
+            txtKisa.Size = new Size(100, 23);
+            txtKisa.TabIndex = 3;
+            // 
+            // txtUzun
+            // 
+            txtUzun.Location = new Point(348, 86);
+            txtUzun.Name = "txtUzun";
+            txtUzun.Size = new Size(100, 23);
+            txtUzun.TabIndex = 4;
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            ClientSize = new Size(647, 302);
+            Controls.Add(label2);
             Controls.Add(label1);
             Controls.Add(btnHesap);
             Controls.Add(txtKisa);
@@ -84,9 +94,10 @@
 
         #endregion
 
-        private TextBox txtUzun;
-        private TextBox txtKisa;
-        private Button btnHesap;
+        private Label label2;
         private Label label1;
+        private Button btnHesap;
+        private TextBox txtKisa;
+        private TextBox txtUzun;
     }
 }

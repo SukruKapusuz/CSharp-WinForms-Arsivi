@@ -148,7 +148,7 @@
             Controls.Add(button2);
             Controls.Add(button1);
             Name = "AnaForm";
-            Text = "Form1";
+            Text = "Hangi Uygulama Açılsın?";
             ResumeLayout(false);
         }
 

@@ -12,18 +12,20 @@ namespace classDenemesi
 
         private void btnHesap_Click(object sender, EventArgs e)
         {
+            gen.KisaKenar = Convert.ToInt32(txtKisa.Text);
+            gen.UzunKenar = Convert.ToInt32(txtUzun.Text);
             
-            Dikdotgen d = new Dikdotgen();
+            
+            Dikdortgen gen = new Dikdortgen();
 
             
-            d.KisaKenar = Convert.ToInt32(txtKisa.Text);
-            d.UzunKenar = Convert.ToInt32(txtUzun.Text);
+            
 
             
-            int alan = d.AlanHesapla();
-            int cevre = d.CevreHesapla();
+            int alan = gen.AlanHesapla();
+            int cevre = gen.CevreHesapla();
 
-            MessageBox.Show($"Dikdörtgenin Alaný: {alan}\nDikdörtgenin Çevresi: {cevre}", "Hesaplama Sonucu");
+            MessageBox.Show();
         }
     }
 }
